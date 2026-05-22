@@ -1,0 +1,4 @@
+.venv310/
+__pycache__/
+outputs/
+*.pyc
